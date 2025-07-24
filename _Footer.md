@@ -1,2 +1,0 @@
-# **Post-Fix Considerations**
-Rebuilding the UEFI partition generates a basic BCD file which enables booting but may lose access to the Windows recovery console. Upgrading using the original USB can restore the recovery partition, though it creates a second one, which is fixable but optional. Additionally, if dual-booting, you'll need to modify the BCD file to include other operating systems, but fixing a corrupted bootloader is often simpler than reinstalling Windows.
